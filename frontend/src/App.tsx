@@ -12,6 +12,7 @@ import BudgetPage from "./pages/BudgetPage";
 import SettingsPage from "./pages/SettingsPage";
 import TrendPage from "./pages/TrendPage";
 import TabellaAnnualePage from "./pages/TabellaAnnualePage";
+import TravePage from "./pages/TravePage";
 
 function App() {
   return (
@@ -30,6 +31,7 @@ function App() {
             <Route path="trend" element={<TrendPage />} />
             <Route path="tabella" element={<TabellaAnnualePage />} />
             <Route path="settings" element={<SettingsPage />} />
+            <Route path="trave" element={<TravePage />} />
           </Route>
         </Routes>
       </BrowserRouter>
