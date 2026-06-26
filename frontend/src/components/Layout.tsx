@@ -35,6 +35,7 @@ const desktopExtraItems = [
   { to: "/trend", label: "Trend Spese", icon: "📉" },
   { to: "/recurring", label: "Ricorrenti", icon: "🔁" },
   { to: "/import", label: "Importa Excel", icon: "📂" },
+  { to: "/trave", label: "Progett. Trave C.A.", icon: "🏗️" },
   { to: "/settings", label: "Impostazioni", icon: "⚙️" },
 ];
 
